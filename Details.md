@@ -18,11 +18,15 @@
 
 ### SourceFileCollector.java
 
-* Replace SourceFileCollector with the 1.0.8 version (IntelliMerge-1.0.7 file collector was only collecting a couple of files. The IntelliMerge-1.0.8 file collector seems to collect the necessary files to merge.)
+* Replace SourceFileCollector with the 1.0.8 version. (IntelliMerge-1.0.7 file collector was only collecting a couple of files. The IntelliMerge-1.0.8 file collector seems to collect the necessary files to merge.)
 
 * Line 137-138: Remove additional file separator causing "path//x". (In some cases, the path would have two consecutive file separators which led to errors. Removing the additional file separator fixed this issue.)
 
-* Line 367-403: Update constructor to use commit hashes and add method `generateMergeScenarioFromCommits`.
+* Line 367-403: Update constructor to use commit hashes and add method `generateMergeScenarioFromCommits`. (This change collects the files from the provided commits.)
+
+### build.gradle
+
+* We updated the dependencies to resolve dependency conflicts with RefactoringMiner-2.1.
 
 ## Steps to replicate
 
