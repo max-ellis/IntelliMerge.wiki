@@ -14,7 +14,7 @@
 
 ### [SimilarityAlg.java](https://github.com/max-ellis/IntelliMerge/blob/evaluation/src/main/java/edu/pku/intellimerge/util/SimilarityAlg.java)
 
-* [Line 171-173](https://github.com/max-ellis/IntelliMerge/blob/5966f75265124221f2429b8dd9b826bbfaea71e1/src/main/java/edu/pku/intellimerge/util/SimilarityAlg.java#L171): Add check to handle NaN error. (Several merge scenarios failed to merge because of a NaN exception, this is fixed in commit `[f4b5166a](https://github.com/max-ellis/IntelliMerge/tree/f4b5166abbd7dffc2040b819670dad31a6b89ae0)`.)
+* [Line 171-173](https://github.com/max-ellis/IntelliMerge/blob/5966f75265124221f2429b8dd9b826bbfaea71e1/src/main/java/edu/pku/intellimerge/util/SimilarityAlg.java#L171): Add check to handle NaN error. (Several merge scenarios failed to merge because of a NaN exception, this is fixed in commit [`f4b5166a`](https://github.com/max-ellis/IntelliMerge/tree/f4b5166abbd7dffc2040b819670dad31a6b89ae0).)
 
 ### [SourceFileCollector.java](https://github.com/max-ellis/IntelliMerge/blob/evaluation/src/main/java/edu/pku/intellimerge/io/SourceFileCollector.java)
 
