@@ -44,6 +44,10 @@
 
 ## Conflicts
 
+### Description
+
+IntelliMerge reported 2,947 more conflicts in our replication than were reported in your paper. We could not compare at the merge scenario level in your paper, but looking into conflicting merge scenarios revealed that several conflicts were strictly annotation, comment, or import related. 
+
 ### Annotations
 
 ```
