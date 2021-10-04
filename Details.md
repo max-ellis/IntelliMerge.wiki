@@ -41,3 +41,34 @@
 * Extract conflict blocks.
 
 * Calculate precision and recall using auto-merged and manually-merged code.
+
+## Conflicts
+
+### Annotations
+
+```
+<<<<<<
+@Override
+======
+>>>>>>
+```
+
+### Imports
+
+```
+<<<<<<
+import java.util.HashSet;
+======
+>>>>>>
+```
+
+### Comments
+
+```
+<<<<<<
+/*
+ * Comment Block
+ */
+======
+>>>>>>
+```
