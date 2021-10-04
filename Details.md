@@ -1,0 +1,39 @@
+## Environment
+
+* Ubuntu 20.04
+
+* Java 11 (Tested IntelliMerge on Java 8 and Java 11 for error-prone, storm, and junit and got the same results)
+
+* Git 2.18.0
+
+## Changes
+
+### IntelliMerge.java
+
+* Line 328-412: Add `mergeBranchesForRefMergeEvaluation` to take commit hashes as input instead of branch names. (Purpose for change: We would like to evaluate on all merged files to determine if any tool reports additional false positives or false negatives. We would also like to see if any tool reports real conflicts that Git misses. Using the commit hashes instead of the branch names allows us to run IntelliMerge on any merge scenario without using a pre-processing step.)
+
+### SimilarityAlg.java
+
+* Line 168-171: Add check to handle NaN error. (Several merge scenarios failed to merge because of a NaN exception, this is fixed in a later commit as well.)
+
+### SourceFileCollector.java
+
+* Replace SourceFileCollector with the 1.0.8 version (IntelliMerge-1.0.7 file collector was only collecting a couple of files. The IntelliMerge-1.0.8 file collector seems to collect the necessary files to merge.)
+
+* Line 137-138: Remove additional file separator causing "path//x". (In some cases, the path would have two consecutive file separators which led to errors. Removing the additional file separator fixed this issue.)
+
+* Line 367-403: Update constructor to use commit hashes and add method `generateMergeScenarioFromCommits`.
+
+## Steps to replicate
+
+* Use RefConfMiner to gather merge scenarios with refactoring-related conflicts from the IntelliMerge dataset.
+
+* Use MergeScenarioMiner to collect the base file, left file, and right file for each conflicting file reported by Git.
+
+* Use `ApiClient.processDirectories` to replay the merge for each merge scenario with IntelliMerge. 
+
+* Remove comments from all files.
+
+* Extract conflict blocks.
+
+* Calculate precision and recall using auto-merged and manually-merged code.
