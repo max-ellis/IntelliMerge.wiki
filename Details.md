@@ -6,6 +6,8 @@
 
 * Git 2.18.0
 
+* [MergeScenarioMiner [Artifact] `7177b8d1`](https://github.com/Symbolk/MergeScenarioMiner/tree/7177b8d1740ecb4fc5f1475542319d6c8bffeb16)
+
 * [RefConfMiner](https://github.com/Symbolk/RefConfMiner) [`127cadb7`](https://github.com/Symbolk/RefConfMiner/tree/127cadb7402d3e2f790cc6edc35035000d0e695d)
 
 ## Changes
