@@ -42,13 +42,7 @@
 
 * Manually input the project name, project url, and the file obtained from RefConMiner in [main.py](https://github.com/Symbolk/MergeScenarioMiner/blob/7177b8d1740ecb4fc5f1475542319d6c8bffeb16/main.py)
 
-* Use `ApiClient.processDirectories` to replay the merge for each merge scenario with IntelliMerge. 
-
-* Remove comments from all files.
-
-* Extract conflict blocks.
-
-* Calculate precision and recall using auto-merged and manually-merged code.
+3. Use `ApiClient.processDirectories` in a java application to replay the merge scenario using the source files collected in step 2 as input. 
 
 ## Conflicts
 
