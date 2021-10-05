@@ -6,6 +6,8 @@
 
 * Git 2.18.0
 
+* [RefConfMiner](https://github.com/Symbolk/RefConfMiner) [`127cadb7`](https://github.com/Symbolk/RefConfMiner/tree/127cadb7402d3e2f790cc6edc35035000d0e695d)
+
 ## Changes
 
 ### [IntelliMerge.java](https://github.com/max-ellis/IntelliMerge/blob/evaluation/src/main/java/edu/pku/intellimerge/client/IntelliMerge.java)
