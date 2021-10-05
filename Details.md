@@ -34,9 +34,13 @@
 
 ## Steps to replicate
 
-* Use RefConfMiner to gather merge scenarios with refactoring-related conflicts from the IntelliMerge dataset.
+1. Use RefConfMiner to gather merge scenarios with refactoring-related conflicts from the [IntelliMerge dataset](https://github.com/Symbolk/IntelliMerge-data) for each project.
 
-* Use MergeScenarioMiner to collect the base file, left file, and right file for each conflicting file reported by Git.
+* Manually input the project ID and the project name for each project.
+
+2. Use the output from RefConfMiner to collect the base, left, and right files for each conflicting file reported by Git.
+
+* Manually input the project name, project url, and the file obtained from RefConMiner in [main.py](https://github.com/Symbolk/MergeScenarioMiner/blob/7177b8d1740ecb4fc5f1475542319d6c8bffeb16/main.py)
 
 * Use `ApiClient.processDirectories` to replay the merge for each merge scenario with IntelliMerge. 
 
