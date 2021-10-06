@@ -32,11 +32,11 @@
 
 1. Use [RefConfMiner](https://github.com/Symbolk/RefConfMiner) [`127cadb7`](https://github.com/Symbolk/RefConfMiner/tree/127cadb7402d3e2f790cc6edc35035000d0e695d) to gather merge scenarios with refactoring-related conflicts from the [IntelliMerge dataset](https://github.com/Symbolk/IntelliMerge-data) for each project.
 
-* Manually input the project ID and the project name for each project.
+* Manually input the project ID and the project name for each project in [data_resolver.py](https://github.com/Symbolk/RefConfMiner/blob/127cadb7402d3e2f790cc6edc35035000d0e695d/stats/data_resolver.py#L375) on line 375..
 
 2. Use the output file from RefConfMiner as input for [MergeScenarioMiner [Artifact] `7177b8d1`](https://github.com/Symbolk/MergeScenarioMiner/tree/7177b8d1740ecb4fc5f1475542319d6c8bffeb16) to collect the base, left, and right files for each conflicting file reported by Git.
 
-* Manually input the project name, project url, and the file obtained from RefConMiner in [main.py](https://github.com/Symbolk/MergeScenarioMiner/blob/7177b8d1740ecb4fc5f1475542319d6c8bffeb16/main.py)
+* Manually input the project name, project url, and the file obtained from RefConMiner in [main.py](https://github.com/Symbolk/MergeScenarioMiner/blob/7177b8d1740ecb4fc5f1475542319d6c8bffeb16/main.py) after line [200](https://github.com/Symbolk/MergeScenarioMiner/blob/7177b8d1740ecb4fc5f1475542319d6c8bffeb16/main.py#L201).
 
 3. Use `ApiClient.processDirectories` in a java application to replay the merge scenario using the source files collected in step 2 as input. 
 
