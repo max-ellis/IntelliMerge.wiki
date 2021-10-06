@@ -6,10 +6,6 @@
 
 * Git 2.18.0
 
-* [MergeScenarioMiner [Artifact] `7177b8d1`](https://github.com/Symbolk/MergeScenarioMiner/tree/7177b8d1740ecb4fc5f1475542319d6c8bffeb16)
-
-* [RefConfMiner](https://github.com/Symbolk/RefConfMiner) [`127cadb7`](https://github.com/Symbolk/RefConfMiner/tree/127cadb7402d3e2f790cc6edc35035000d0e695d)
-
 ## Changes
 
 ### [IntelliMerge.java](https://github.com/max-ellis/IntelliMerge/blob/evaluation/src/main/java/edu/pku/intellimerge/client/IntelliMerge.java)
@@ -34,11 +30,11 @@
 
 ## Steps to replicate
 
-1. Use RefConfMiner to gather merge scenarios with refactoring-related conflicts from the [IntelliMerge dataset](https://github.com/Symbolk/IntelliMerge-data) for each project.
+1. Use [RefConfMiner](https://github.com/Symbolk/RefConfMiner) [`127cadb7`](https://github.com/Symbolk/RefConfMiner/tree/127cadb7402d3e2f790cc6edc35035000d0e695d) to gather merge scenarios with refactoring-related conflicts from the [IntelliMerge dataset](https://github.com/Symbolk/IntelliMerge-data) for each project.
 
 * Manually input the project ID and the project name for each project.
 
-2. Use the output from RefConfMiner to collect the base, left, and right files for each conflicting file reported by Git.
+2. Use the output file from RefConfMiner as input for [MergeScenarioMiner [Artifact] `7177b8d1`](https://github.com/Symbolk/MergeScenarioMiner/tree/7177b8d1740ecb4fc5f1475542319d6c8bffeb16) to collect the base, left, and right files for each conflicting file reported by Git.
 
 * Manually input the project name, project url, and the file obtained from RefConMiner in [main.py](https://github.com/Symbolk/MergeScenarioMiner/blob/7177b8d1740ecb4fc5f1475542319d6c8bffeb16/main.py)
 
